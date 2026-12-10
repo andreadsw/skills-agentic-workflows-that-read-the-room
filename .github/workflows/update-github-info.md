@@ -48,8 +48,8 @@ and GitHub Changelog.
    - Mention the source (GitHub Blog or GitHub Changelog) for every item that
      comes from those sites, as Mona's notes require.
    - Prefer updates that help developers learn GitHub faster.
-5. Open a pull request with your changes using the create-pull-request safe
-   output so Mona can review everything before it goes live. Summarize in the
+5. Open a pull request for Mona to review using the create-pull-request safe
+   output, so she can check everything before it goes live. Summarize in the
    PR description which stories you added and where they came from.
 
 ## Guardrails
